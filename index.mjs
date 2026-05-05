@@ -66,7 +66,7 @@ api.post('/reserva', async (req, res) => {
     const d1 = new Date(data_entrada);
     const d2 = new Date(data_saida);
     const diferenca = d2 - d1;
-    let total_diarias = Math.ceil(diferenca / (mjh * 60 * 60 * 24));
+    let total_diarias = Math.ceil(diferenca / (1000 * 60 * 60 * 24));
     
     if (total_diarias <= 0) total_diarias = 1;
 
